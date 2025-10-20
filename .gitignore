@@ -1,0 +1,15 @@
+# Initialize git
+git init
+
+# Add all files
+git add .
+
+# Commit
+git commit -m "Initial commit - Booking automation framework"
+
+# Connect to GitHub (replace YOUR_USERNAME and REPO_NAME)
+git remote add origin https://github.com/YOUR_USERNAME/SumergeAutomationTask.git
+
+# Push to GitHub
+git branch -M main
+git push -u origin main
